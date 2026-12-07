@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:20:30.459539+00:00",
+  "generatedAt": "2026-12-07T17:22:07.876708+00:00",
   "count": 65663,
   "providers": {
     "ALBERTA511_CA": 368,
@@ -30,14 +30,7 @@
     "online": 65599,
     "unknown": 64
   },
-  "reports": [
-    {
-      "provider": "DEDUPE",
-      "status": "ok",
-      "hidden": 6309,
-      "restored": 0
-    }
-  ],
+  "reports": [],
   "database": "data/cams.sqlite3",
   "countries": {
     "United States": 17342,
@@ -633,5 +626,5 @@
     "unknown": 64,
     "archivedLegacyYouTube": 144
   },
-  "statisticsGeneratedAt": "2026-12-07T14:20:31.191911+00:00"
+  "statisticsGeneratedAt": "2026-12-07T17:22:08.713556+00:00"
 }
