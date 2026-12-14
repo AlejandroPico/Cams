@@ -1,176 +1,171 @@
 Windy: AD (117) | acumuladas 0 | peticiones 1
-Windy: AE (1) | acumuladas 117 | peticiones 5
-Windy: AG (1) | acumuladas 117 | peticiones 8
-Windy: AI (1) | acumuladas 118 | peticiones 10
-Windy: AL (12) | acumuladas 119 | peticiones 12
-Windy: AQ (16) | acumuladas 130 | peticiones 16
-Windy: AR (76) | acumuladas 145 | peticiones 18
-Windy: AT (3128) | acumuladas 218 | peticiones 22
+Windy: AG (1) | acumuladas 117 | peticiones 7
+Windy: AI (1) | acumuladas 118 | peticiones 9
+Windy: AL (13) | acumuladas 119 | peticiones 11
+Windy: AQ (17) | acumuladas 132 | peticiones 15
+Windy: AR (76) | acumuladas 149 | peticiones 17
+Windy: AT (3104) | acumuladas 224 | peticiones 21
 Windy: AT no cabe en una consulta, troceando por categoria
-Windy: AT/traffic declara 1115, troceando por region
-Windy: AT/mountain declara 1202, troceando por region
-Windy: AT/landscape declara 1326, troceando por region
-Windy: AU (1768) | acumuladas 3328 | peticiones 365
+Windy: AT/traffic declara 1113, troceando por region
+Windy: AT/mountain declara 1167, troceando por region
+Windy: AU (1658) | acumuladas 3315 | peticiones 294
 Windy: AU no cabe en una consulta, troceando por categoria
-Windy: AZ (7) | acumuladas 5052 | peticiones 467
-Windy: BA (104) | acumuladas 5059 | peticiones 469
-Windy: BE (100) | acumuladas 5160 | peticiones 475
-Windy: BG (100) | acumuladas 5257 | peticiones 480
-Windy: BM (1) | acumuladas 5353 | peticiones 488
-Windy: BR (150) | acumuladas 5354 | peticiones 493
-Windy: BS (3) | acumuladas 5500 | peticiones 498
-Windy: BW (3) | acumuladas 5502 | peticiones 502
-Windy: BY (4) | acumuladas 5505 | peticiones 504
-Windy: BZ (1) | acumuladas 5508 | peticiones 506
-Windy: CA (3506) | acumuladas 5509 | peticiones 508
+Windy: AZ (7) | acumuladas 4820 | peticiones 397
+Windy: BA (106) | acumuladas 4827 | peticiones 399
+Windy: BE (95) | acumuladas 4933 | peticiones 405
+Windy: BG (99) | acumuladas 5027 | peticiones 409
+Windy: BM (1) | acumuladas 5126 | peticiones 416
+Windy: BR (157) | acumuladas 5127 | peticiones 421
+Windy: BS (2) | acumuladas 5280 | peticiones 426
+Windy: BW (3) | acumuladas 5282 | peticiones 430
+Windy: BY (4) | acumuladas 5285 | peticiones 432
+Windy: BZ (1) | acumuladas 5289 | peticiones 434
+Windy: CA (2883) | acumuladas 5290 | peticiones 436
 Windy: CA no cabe en una consulta, troceando por categoria
-Windy: CA/traffic declara 2893, troceando por region
-Windy: CA/traffic/CA.08 declara 1489, subdividiendo en 16 zonas
-Windy: CH (1485) | acumuladas 7099 | peticiones 752
+Windy: CA/traffic declara 2319, troceando por region
+Windy: CH (1476) | acumuladas 8153 | peticiones 635
 Windy: CH no cabe en una consulta, troceando por categoria
-Windy: CK (4) | acumuladas 8569 | peticiones 854
-Windy: CL (107) | acumuladas 8570 | peticiones 856
-Windy: CN (190) | acumuladas 8676 | peticiones 861
-Windy: CO (23) | acumuladas 8866 | peticiones 866
-Windy: CR (11) | acumuladas 8889 | peticiones 868
-Windy: CV (3) | acumuladas 8900 | peticiones 871
-Windy: CY (12) | acumuladas 8902 | peticiones 875
-Windy: CZ (1376) | acumuladas 8914 | peticiones 877
+Windy: CK (4) | acumuladas 9623 | peticiones 737
+Windy: CL (104) | acumuladas 9627 | peticiones 739
+Windy: CN (190) | acumuladas 9731 | peticiones 744
+Windy: CO (22) | acumuladas 9920 | peticiones 749
+Windy: CR (13) | acumuladas 9942 | peticiones 751
+Windy: CV (2) | acumuladas 9955 | peticiones 754
+Windy: CY (12) | acumuladas 9957 | peticiones 758
+Windy: CZ (1346) | acumuladas 9969 | peticiones 760
 Windy: CZ no cabe en una consulta, troceando por categoria
-Windy: DE (2812) | acumuladas 10260 | peticiones 967
+Windy: DE (2780) | acumuladas 11296 | peticiones 851
 Windy: DE no cabe en una consulta, troceando por categoria
-Windy: DE/meteo declara 1173, troceando por region
-Windy: DK (47) | acumuladas 13021 | peticiones 1168
-Windy: DM (1) | acumuladas 13068 | peticiones 1170
-Windy: DO (2) | acumuladas 13069 | peticiones 1172
-Windy: EC (3) | acumuladas 13071 | peticiones 1175
-Windy: EE (24) | acumuladas 13074 | peticiones 1177
-Windy: EG (2) | acumuladas 13098 | peticiones 1179
-Windy: ES (1494) | acumuladas 13100 | peticiones 1183
+Windy: DE/meteo declara 1362, troceando por region
+Windy: DK (46) | acumuladas 14029 | peticiones 1054
+Windy: DO (1) | acumuladas 14074 | peticiones 1057
+Windy: EC (3) | acumuladas 14075 | peticiones 1060
+Windy: EE (25) | acumuladas 14078 | peticiones 1062
+Windy: EG (2) | acumuladas 14103 | peticiones 1064
+Windy: ES (1466) | acumuladas 14105 | peticiones 1068
 Windy: ES no cabe en una consulta, troceando por categoria
-Windy: FI (1711) | acumuladas 14565 | peticiones 1285
+Windy: FI (1711) | acumuladas 15565 | peticiones 1170
 Windy: FI no cabe en una consulta, troceando por categoria
-Windy: FI/traffic declara 1555, troceando por region
-Windy: FJ (1) | acumuladas 16273 | peticiones 1451
-Windy: FK (1) | acumuladas 16274 | peticiones 1453
-Windy: FO (49) | acumuladas 16275 | peticiones 1456
-Windy: FR (2243) | acumuladas 16323 | peticiones 1458
+Windy: FI/traffic declara 1556, troceando por region
+Windy: FJ (1) | acumuladas 17270 | peticiones 1342
+Windy: FK (1) | acumuladas 17271 | peticiones 1344
+Windy: FO (47) | acumuladas 17272 | peticiones 1347
+Windy: FR (2234) | acumuladas 17319 | peticiones 1349
 Windy: FR no cabe en una consulta, troceando por categoria
-Windy: GB (1342) | acumuladas 18506 | peticiones 1580
+Windy: GB (1325) | acumuladas 19517 | peticiones 1470
 Windy: GB no cabe en una consulta, troceando por categoria
-Windy: GE (15) | acumuladas 19837 | peticiones 1677
-Windy: GG (5) | acumuladas 19852 | peticiones 1680
-Windy: GI (4) | acumuladas 19857 | peticiones 1683
-Windy: GL (5) | acumuladas 19860 | peticiones 1685
-Windy: GR (523) | acumuladas 19865 | peticiones 1691
-Windy: GS (1) | acumuladas 20369 | peticiones 1703
-Windy: GT (26) | acumuladas 20370 | peticiones 1705
-Windy: HN (1) | acumuladas 20396 | peticiones 1712
-Windy: HR (187) | acumuladas 20397 | peticiones 1714
-Windy: HU (745) | acumuladas 20583 | peticiones 1720
-Windy: ID (664) | acumuladas 21328 | peticiones 1736
-Windy: IE (33) | acumuladas 21984 | peticiones 1751
-Windy: IL (23) | acumuladas 22017 | peticiones 1753
-Windy: IM (14) | acumuladas 22040 | peticiones 1755
-Windy: IN (10) | acumuladas 22054 | peticiones 1757
-Windy: IS (437) | acumuladas 22064 | peticiones 1762
-Windy: IT (3311) | acumuladas 22499 | peticiones 1772
+Windy: GE (14) | acumuladas 20832 | peticiones 1567
+Windy: GG (4) | acumuladas 20846 | peticiones 1570
+Windy: GI (3) | acumuladas 20850 | peticiones 1573
+Windy: GL (5) | acumuladas 20853 | peticiones 1575
+Windy: GR (508) | acumuladas 20858 | peticiones 1581
+Windy: GT (26) | acumuladas 21363 | peticiones 1594
+Windy: HN (1) | acumuladas 21389 | peticiones 1601
+Windy: HR (236) | acumuladas 21390 | peticiones 1603
+Windy: HU (749) | acumuladas 21626 | peticiones 1610
+Windy: ID (577) | acumuladas 22372 | peticiones 1626
+Windy: IE (31) | acumuladas 22944 | peticiones 1639
+Windy: IL (23) | acumuladas 22975 | peticiones 1641
+Windy: IM (13) | acumuladas 22998 | peticiones 1643
+Windy: IN (8) | acumuladas 23011 | peticiones 1645
+Windy: IS (431) | acumuladas 23017 | peticiones 1650
+Windy: IT (3247) | acumuladas 23448 | peticiones 1660
 Windy: IT no cabe en una consulta, troceando por categoria
-Windy: IT/mountain declara 1249, troceando por region
-Windy: IT/landscape declara 1666, troceando por region
-Windy: JE (2) | acumuladas 25619 | peticiones 2078
-Windy: JM (1) | acumuladas 25621 | peticiones 2080
-Windy: JP (1486) | acumuladas 25621 | peticiones 2083
+Windy: IT/mountain declara 1246, troceando por region
+Windy: IT/landscape declara 1603, troceando por region
+Windy: JE (2) | acumuladas 26655 | peticiones 1965
+Windy: JM (1) | acumuladas 26657 | peticiones 1967
+Windy: JP (1469) | acumuladas 26658 | peticiones 1970
 Windy: JP no cabe en una consulta, troceando por categoria
-Windy: KE (69) | acumuladas 27084 | peticiones 2169
-Windy: KG (50) | acumuladas 27152 | peticiones 2172
-Windy: KR (162) | acumuladas 27202 | peticiones 2180
-Windy: KY (6) | acumuladas 27363 | peticiones 2186
-Windy: KZ (19) | acumuladas 27369 | peticiones 2188
-Windy: LC (1) | acumuladas 27388 | peticiones 2192
-Windy: LI (8) | acumuladas 27389 | peticiones 2194
-Windy: LK (1) | acumuladas 27397 | peticiones 2196
-Windy: LS (2) | acumuladas 27398 | peticiones 2199
-Windy: LT (21) | acumuladas 27400 | peticiones 2201
-Windy: LU (44) | acumuladas 27421 | peticiones 2203
-Windy: LV (39) | acumuladas 27465 | peticiones 2205
-Windy: MA (7) | acumuladas 27503 | peticiones 2208
-Windy: MD (5) | acumuladas 27509 | peticiones 2211
-Windy: ME (11) | acumuladas 27514 | peticiones 2213
-Windy: MG (2) | acumuladas 27525 | peticiones 2216
-Windy: MK (18) | acumuladas 27527 | peticiones 2219
-Windy: MT (4) | acumuladas 27545 | peticiones 2229
-Windy: MU (1) | acumuladas 27549 | peticiones 2231
-Windy: MV (6) | acumuladas 27550 | peticiones 2233
-Windy: MX (45) | acumuladas 27555 | peticiones 2236
-Windy: MY (108) | acumuladas 27600 | peticiones 2238
-Windy: MZ (5) | acumuladas 27708 | peticiones 2242
-Windy: NA (6) | acumuladas 27713 | peticiones 2244
-Windy: NI (7) | acumuladas 27719 | peticiones 2250
-Windy: NL (136) | acumuladas 27725 | peticiones 2252
-Windy: NO (1533) | acumuladas 27857 | peticiones 2256
+Windy: KE (64) | acumuladas 28069 | peticiones 2057
+Windy: KG (51) | acumuladas 28132 | peticiones 2060
+Windy: KN (1) | acumuladas 28183 | peticiones 2066
+Windy: KR (166) | acumuladas 28184 | peticiones 2069
+Windy: KY (6) | acumuladas 28350 | peticiones 2075
+Windy: KZ (19) | acumuladas 28356 | peticiones 2077
+Windy: LB (1) | acumuladas 28375 | peticiones 2080
+Windy: LC (1) | acumuladas 28376 | peticiones 2082
+Windy: LI (8) | acumuladas 28377 | peticiones 2084
+Windy: LK (1) | acumuladas 28385 | peticiones 2086
+Windy: LS (2) | acumuladas 28386 | peticiones 2089
+Windy: LT (21) | acumuladas 28388 | peticiones 2091
+Windy: LU (44) | acumuladas 28409 | peticiones 2093
+Windy: LV (43) | acumuladas 28453 | peticiones 2095
+Windy: MA (7) | acumuladas 28496 | peticiones 2098
+Windy: MD (5) | acumuladas 28503 | peticiones 2101
+Windy: ME (11) | acumuladas 28508 | peticiones 2103
+Windy: MG (2) | acumuladas 28519 | peticiones 2106
+Windy: MK (18) | acumuladas 28521 | peticiones 2109
+Windy: MT (4) | acumuladas 28539 | peticiones 2119
+Windy: MU (1) | acumuladas 28543 | peticiones 2121
+Windy: MV (7) | acumuladas 28544 | peticiones 2123
+Windy: MX (49) | acumuladas 28551 | peticiones 2126
+Windy: MY (105) | acumuladas 28600 | peticiones 2128
+Windy: MZ (5) | acumuladas 28705 | peticiones 2132
+Windy: NA (6) | acumuladas 28710 | peticiones 2134
+Windy: NI (5) | acumuladas 28715 | peticiones 2140
+Windy: NL (130) | acumuladas 28716 | peticiones 2142
+Windy: NO (1528) | acumuladas 28845 | peticiones 2146
 Windy: NO no cabe en una consulta, troceando por categoria
-Windy: NP (3) | acumuladas 29382 | peticiones 2355
-Windy: NZ (477) | acumuladas 29385 | peticiones 2359
-Windy: PE (1) | acumuladas 29841 | peticiones 2372
-Windy: PG (34) | acumuladas 29842 | peticiones 2375
-Windy: PH (10) | acumuladas 29875 | peticiones 2377
-Windy: PL (710) | acumuladas 29885 | peticiones 2380
-Windy: PT (180) | acumuladas 30590 | peticiones 2400
-Windy: PY (6) | acumuladas 30766 | peticiones 2406
-Windy: RO (133) | acumuladas 30772 | peticiones 2410
-Windy: RS (50) | acumuladas 30901 | peticiones 2414
-Windy: RU (477) | acumuladas 30949 | peticiones 2417
-Windy: SC (1) | acumuladas 31422 | peticiones 2431
-Windy: SE (1001) | acumuladas 31423 | peticiones 2434
-Windy: SG (1) | acumuladas 32421 | peticiones 2456
-Windy: SI (722) | acumuladas 32422 | peticiones 2459
-Windy: SK (306) | acumuladas 33141 | peticiones 2476
-Windy: SM (21) | acumuladas 33436 | peticiones 2485
-Windy: SN (1) | acumuladas 33456 | peticiones 2487
-Windy: TC (2) | acumuladas 33457 | peticiones 2497
-Windy: TH (129) | acumuladas 33459 | peticiones 2502
-Windy: TN (2) | acumuladas 33588 | peticiones 2510
-Windy: TR (66) | acumuladas 33590 | peticiones 2513
-Windy: TT (4) | acumuladas 33653 | peticiones 2516
-Windy: TW (95) | acumuladas 33656 | peticiones 2519
-Windy: TZ (4) | acumuladas 33751 | peticiones 2522
-Windy: UG (1) | acumuladas 33754 | peticiones 2525
-Windy: US (32818) | acumuladas 33755 | peticiones 2528
+Windy: NP (2) | acumuladas 30370 | peticiones 2246
+Windy: NZ (455) | acumuladas 30372 | peticiones 2250
+Windy: PE (1) | acumuladas 30825 | peticiones 2263
+Windy: PG (25) | acumuladas 30826 | peticiones 2266
+Windy: PH (10) | acumuladas 30846 | peticiones 2268
+Windy: PL (690) | acumuladas 30856 | peticiones 2271
+Windy: PT (177) | acumuladas 31541 | peticiones 2290
+Windy: PY (6) | acumuladas 31718 | peticiones 2296
+Windy: RO (124) | acumuladas 31724 | peticiones 2300
+Windy: RS (49) | acumuladas 31848 | peticiones 2304
+Windy: RU (438) | acumuladas 31897 | peticiones 2306
+Windy: SC (1) | acumuladas 32335 | peticiones 2319
+Windy: SE (1000) | acumuladas 32336 | peticiones 2322
+Windy: SG (1) | acumuladas 33336 | peticiones 2344
+Windy: SI (753) | acumuladas 33337 | peticiones 2347
+Windy: SK (296) | acumuladas 34088 | peticiones 2365
+Windy: SM (21) | acumuladas 34379 | peticiones 2373
+Windy: SN (1) | acumuladas 34400 | peticiones 2375
+Windy: TC (2) | acumuladas 34401 | peticiones 2385
+Windy: TH (102) | acumuladas 34403 | peticiones 2390
+Windy: TN (2) | acumuladas 34505 | peticiones 2398
+Windy: TR (53) | acumuladas 34507 | peticiones 2401
+Windy: TT (3) | acumuladas 34560 | peticiones 2404
+Windy: TW (88) | acumuladas 34563 | peticiones 2407
+Windy: TZ (4) | acumuladas 34650 | peticiones 2410
+Windy: UG (1) | acumuladas 34654 | peticiones 2413
+Windy: US (30729) | acumuladas 34655 | peticiones 2416
 Windy: US no cabe en una consulta, troceando por categoria
-Windy: US/meteo declara 2583, troceando por region
-Windy: US/city declara 3849, troceando por region
-Windy: US/traffic declara 30497, troceando por region
-Windy: US/traffic/US.CA declara 2601, subdividiendo en 16 zonas
-Windy: US/traffic/US.FL declara 4382, subdividiendo en 16 zonas
-Windy: US/traffic/US.GA declara 3181, subdividiendo en 16 zonas
-Windy: US/traffic/US.IA declara 1073, subdividiendo en 16 zonas
-Windy: US/traffic/US.MN declara 1470, subdividiendo en 16 zonas
-Windy: US/traffic/US.OH declara 1100, subdividiendo en 16 zonas
-Windy: US/traffic/US.PA declara 1297, subdividiendo en 16 zonas
-Windy: US/traffic/US.TX declara 3562, subdividiendo en 16 zonas
-Windy: US/traffic/US.VA declara 1489, subdividiendo en 16 zonas
-Windy: US/traffic/US.WA declara 1475, subdividiendo en 16 zonas
-Windy: UY (3) | acumuladas 53948 | peticiones 4466
-Windy: UZ (2) | acumuladas 53951 | peticiones 4468
-Windy: VC (1) | acumuladas 53953 | peticiones 4471
-Windy: VE (5) | acumuladas 53954 | peticiones 4473
-Windy: VG (1) | acumuladas 53959 | peticiones 4475
-Windy: VN (705) | acumuladas 53960 | peticiones 4478
-Windy: VU (3) | acumuladas 54663 | peticiones 4494
-Windy: ZA (61) | acumuladas 54666 | peticiones 4500
-Windy: ZM (2) | acumuladas 54725 | peticiones 4503
-Windy: ZW (20) | acumuladas 54727 | peticiones 4505
+Windy: US/meteo declara 2719, troceando por region
+Windy: US/city declara 3568, troceando por region
+Windy: US/traffic declara 28451, troceando por region
+Windy: US/traffic/US.CA declara 2614, subdividiendo en 16 zonas
+Windy: US/traffic/US.FL declara 2603, subdividiendo en 16 zonas
+Windy: US/traffic/US.GA declara 3449, subdividiendo en 16 zonas
+Windy: US/traffic/US.IA declara 1058, subdividiendo en 16 zonas
+Windy: US/traffic/US.MN declara 1462, subdividiendo en 16 zonas
+Windy: US/traffic/US.OH declara 1114, subdividiendo en 16 zonas
+Windy: US/traffic/US.PA declara 1450, subdividiendo en 16 zonas
+Windy: US/traffic/US.TX declara 3646, subdividiendo en 16 zonas
+Windy: US/traffic/US.VA declara 1505, subdividiendo en 16 zonas
+Windy: US/traffic/US.WA declara 1474, subdividiendo en 16 zonas
+Windy: UY (3) | acumuladas 64443 | peticiones 4312
+Windy: UZ (2) | acumuladas 64446 | peticiones 4314
+Windy: VC (1) | acumuladas 64448 | peticiones 4317
+Windy: VE (5) | acumuladas 64449 | peticiones 4319
+Windy: VG (1) | acumuladas 64454 | peticiones 4321
+Windy: VN (688) | acumuladas 64455 | peticiones 4324
+Windy: VU (3) | acumuladas 65141 | peticiones 4339
+Windy: ZA (66) | acumuladas 65144 | peticiones 4345
+Windy: ZM (3) | acumuladas 65208 | peticiones 4348
+Windy: ZW (19) | acumuladas 65211 | peticiones 4350
 Windy: recorrido completo
-Windy: 54747 camaras unicas con 4506 peticiones
+Windy: 65230 camaras unicas con 4351 peticiones
 Windy: particion incompleta -> {'countries': 'AT'}
 Windy: particion incompleta -> {'countries': 'AU'}
-Windy: particion incompleta -> {'countries': 'CA', 'categories': 'traffic', 'regions': 'CA.08'}
-Windy: particion incompleta -> {'countries': 'CA', 'categories': 'traffic', 'regions': 'CA.08', 'nearby': '43.5818,-80.6105,250'}
 Windy: particion incompleta -> {'countries': 'CA'}
 Windy: particion incompleta -> {'countries': 'CH'}
 Windy: particion incompleta -> {'countries': 'CZ'}
-Windy: particion incompleta -> DE/meteo: 1172 de 1173 localizadas por region
+Windy: particion incompleta -> DE/meteo: 1360 de 1362 localizadas por region
 Windy: particion incompleta -> {'countries': 'DE'}
 Windy: particion incompleta -> {'countries': 'ES'}
 Windy: particion incompleta -> {'countries': 'FI'}
@@ -179,16 +174,13 @@ Windy: particion incompleta -> {'countries': 'GB'}
 Windy: particion incompleta -> {'countries': 'IT'}
 Windy: particion incompleta -> {'countries': 'JP'}
 Windy: particion incompleta -> {'countries': 'NO'}
-Windy: particion incompleta -> US/meteo: 2581 de 2583 localizadas por region
-Windy: particion incompleta -> US/city: 3848 de 3849 localizadas por region
+Windy: particion incompleta -> US/meteo: 2718 de 2719 localizadas por region
+Windy: particion incompleta -> US/city: 3567 de 3568 localizadas por region
 Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.CA'}
 Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.CA', 'nearby': '33.8458,-118.1687,237'}
 Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.CA', 'nearby': '33.8458,-115.7564,237'}
 Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.FL'}
-Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.FL', 'nearby': '25.3559,-80.9835,167'}
-Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.FL', 'nearby': '26.9668,-80.9835,166'}
-Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.FL', 'nearby': '28.5778,-82.8176,165'}
-Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.FL', 'nearby': '28.5778,-80.9835,165'}
+Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.FL', 'nearby': '26.9792,-80.9835,166'}
 Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.GA'}
 Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.GA', 'nearby': '33.346,-84.9347,106'}
 Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.GA', 'nearby': '33.346,-83.7657,106'}
@@ -203,12 +195,12 @@ Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'reg
 Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.OH'}
 Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.PA'}
 Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.TX'}
-Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.TX', 'nearby': '29.0055,-96.1588,250'}
-Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.TX', 'nearby': '31.0791,-96.1588,250'}
-Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.TX', 'nearby': '33.1527,-96.1588,250'}
+Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.TX', 'nearby': '29.6904,-96.1892,250'}
+Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.TX', 'nearby': '32.2206,-96.1892,250'}
+Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.TX', 'nearby': '34.7509,-96.1892,250'}
 Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.VA'}
 Windy: particion incompleta -> {'countries': 'US', 'categories': 'traffic', 'regions': 'US.WA'}
-Windy: particion incompleta -> US/traffic: 30496 de 30497 localizadas por region
+Windy: particion incompleta -> US/traffic: 28450 de 28451 localizadas por region
 Windy: particion incompleta -> {'countries': 'US'}
-{"provider": "WINDY_WEBCAMS", "status": "ok", "count": 54747, "pruned": 13614, "peticiones": 4506, "recorridoCompleto": true}
-Windy catalog ready: 71972 public records
+{"provider": "WINDY_WEBCAMS", "status": "ok", "count": 65230, "pruned": 2022, "peticiones": 4351, "recorridoCompleto": true}
+Windy catalog ready: 82451 public records
